@@ -1,0 +1,16 @@
+export const DEFAULTS = {
+  mass: 1.0,
+  spin: 0.7,
+  temperature: 8500,
+  density: 2.0,
+  diskSpeed: 1.0,
+  diskOuterRadius: 15.0,
+  cameraRadius: 20.0,
+  cameraTheta: 0.0,
+  cameraPhi: Math.PI / 3,
+  quality: 1.0,
+  bloom: 0.8,
+  frameDragScale: 5.0,
+  embeddingDepth: 1.0,
+  wireframeOpacity: 0.3,
+};

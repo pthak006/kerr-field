@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite:*)",
+      "Bash(curl -s http://localhost:5173)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx electron-builder:*)",
+      "Bash(xattr -cr \"/Users/parthathakuria/Desktop/kerr-field/release/mac-arm64/Kerr Black Hole.app\")",
+      "Bash(xattr -cr ~/Library/Caches/electron)",
+      "Bash(xattr -cr ~/Library/Caches/electron-builder)",
+      "Bash(xattr -cr ~/Library/Caches/electron/)",
+      "Bash(dot_clean ~/Library/Caches/electron/)",
+      "Bash(CSC_IDENTITY_AUTO_DISCOVERY=false npx electron-builder --mac --dir)",
+      "Bash(xattr -l \"/Users/parthathakuria/Desktop/kerr-field/release/mac-arm64/Kerr Black Hole.app/Contents/Frameworks/Kerr Black Hole Helper \\(GPU\\).app/Contents/MacOS/Kerr Black Hole Helper \\(GPU\\)\")",
+      "Bash(open \"/Users/parthathakuria/Desktop/kerr-field/release/mac-arm64/Kerr Black Hole.app\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
